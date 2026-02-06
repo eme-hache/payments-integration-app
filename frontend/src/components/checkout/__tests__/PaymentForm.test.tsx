@@ -37,7 +37,7 @@ describe('PaymentForm', () => {
       loading: false,
       error: null
     },
-    cart: { items: [{ id: '1', quantity: 1, price: 100, name: 'Item', imageUrl: 'url' }], isOpen: false },
+    cart: { items: [{ id: '1', quantity: 1, price: 100, name: 'Item', imageUrl: 'url', stock: 10 }], isOpen: false },
     auth: {
       user: {
         id: 'u1',

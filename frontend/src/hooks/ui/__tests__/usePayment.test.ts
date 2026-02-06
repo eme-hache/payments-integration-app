@@ -38,7 +38,7 @@ describe('usePayment hook', () => {
   });
 
   const validState = {
-    cart: { items: [{ id: 'p1', quantity: 1, price: 1000, name: 'Product 1', imageUrl: 'url' }], isOpen: false, isCheckoutOpen: false },
+    cart: { items: [{ id: 'p1', quantity: 1, price: 1000, name: 'Product 1', imageUrl: 'url', stock: 10 }], isOpen: false, isCheckoutOpen: false },
     auth: {
       user: {
         id: 'u1',

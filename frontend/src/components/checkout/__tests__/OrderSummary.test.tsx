@@ -4,8 +4,8 @@ import OrderSummary from '../OrderSummary';
 import { SHIPPING_FEE } from '../../../constants';
 
 const mockItems = [
-  { id: '1', name: 'Test Product', price: 10000, quantity: 2, imageUrl: 'https://placehold.co/100' },
-  { id: '2', name: 'Another Product', price: 20000, quantity: 1, imageUrl: 'https://placehold.co/100' },
+  { id: '1', name: 'Test Product', price: 10000, quantity: 2, imageUrl: 'https://placehold.co/100', stock: 10 },
+  { id: '2', name: 'Another Product', price: 20000, quantity: 1, imageUrl: 'https://placehold.co/100', stock: 5 },
 ];
 
 describe('OrderSummary', () => {
