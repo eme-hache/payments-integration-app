@@ -13,7 +13,7 @@ describe('CartDrawer', () => {
     const preloadedState = {
       cart: {
         items: [
-          { id: '1', name: 'Premium Coffee', price: 25000, quantity: 2, imageUrl: 'url' }
+          { id: '1', name: 'Premium Coffee', price: 25000, quantity: 2, imageUrl: 'url', stock: 5 }
         ],
         isOpen: true
       }
@@ -41,7 +41,7 @@ describe('CartDrawer', () => {
   it('should allow changing item quantity and removing items', () => {
     const preloadedState = {
       cart: {
-        items: [{ id: '1', name: 'Item 1', price: 1000, quantity: 2, imageUrl: 'url' }],
+        items: [{ id: '1', name: 'Item 1', price: 1000, quantity: 2, imageUrl: 'url', stock: 10 }],
         isOpen: true,
         isCheckoutOpen: false
       }
@@ -58,6 +58,20 @@ describe('CartDrawer', () => {
     const removeButton = screen.getByLabelText('Remove item');
     fireEvent.click(removeButton);
     expect(store.getState().cart.items).toHaveLength(0);
+  });
+
+  it('should disable increase button when quantity limit reached', () => {
+    const preloadedState = {
+      cart: {
+        items: [{ id: '1', name: 'Item 1', price: 1000, quantity: 2, imageUrl: 'url', stock: 2 }],
+        isOpen: true,
+        isCheckoutOpen: false
+      }
+    };
+    renderWithProviders(<CartDrawer />, { preloadedState });
+
+    const plusButton = screen.getByLabelText('Increase quantity');
+    expect(plusButton).toBeDisabled();
   });
 
   it('should toggle cart when clicking backdrop', () => {

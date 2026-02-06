@@ -23,6 +23,7 @@ const ProductCard: React.FC<ProductCardProps> = ({ id, name, price, stock, descr
       name,
       price,
       quantity: 1,
+      stock,
       imageUrl: imageUrl || `https://api.dicebear.com/7.x/shapes/svg?seed=${name}`
     }));
   };

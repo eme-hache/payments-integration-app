@@ -4,6 +4,7 @@ export interface CartItem {
   price: number;
   quantity: number;
   imageUrl: string;
+  stock: number;
 }
 
 export interface CartState {

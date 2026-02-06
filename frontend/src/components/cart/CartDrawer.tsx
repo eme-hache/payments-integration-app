@@ -91,7 +91,8 @@ const CartDrawer: React.FC = () => {
                           </span>
                           <button
                             onClick={() => dispatch(updateQuantity({ id: item.id, quantity: item.quantity + 1 }))}
-                            className="p-1 hover:bg-white hover:shadow-sm rounded-md transition-all text-slate-400 hover:text-brand-primary"
+                            disabled={item.quantity >= item.stock}
+                            className={`p-1 rounded-md transition-all ${item.quantity >= item.stock ? 'text-slate-300 cursor-not-allowed' : 'hover:bg-white hover:shadow-sm text-slate-400 hover:text-brand-primary'}`}
                             aria-label="Increase quantity"
                           >
                             <Plus size={14} />
