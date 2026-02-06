@@ -176,6 +176,33 @@ npm run test:coverage
 - **Statements**: >85%
 - **Lines**: >85%
 
+## ☁️ Cloud Architecture & Deployment
+
+The application is deployed on AWS using a serverless and scalable architecture:
+
+**Backend:**
+- **Runtime**: AWS Lambda (Node.js) via Serverless Framework.
+- **API Management**: AWS API Gateway.
+- **Database**: AWS RDS (PostgreSQL).
+
+**Frontend:**
+- **Hosting**: AWS S3 (Static Website Hosting).
+- **CDN**: AWS CloudFront (Global Content Delivery Network).
+- **Live URL**: `https://d3uydvg5bthezz.cloudfront.net/`
+
+## 📚 API Documentation
+
+### Swagger UI
+The API is fully documented using Swagger/OpenAPI. You can access the interactive documentation at:
+- **URL**: `https://m336tsw7f4.execute-api.us-east-2.amazonaws.com/production/api`
+
+### Postman
+To use the API with Postman:
+1. Open Postman.
+2. Click **Import**.
+3. Enter the Swagger JSON URL: `https://m336tsw7f4.execute-api.us-east-2.amazonaws.com/production/api-json`.
+4. This will automatically import all endpoints, request bodies, and examples.
+
 ## 🛡️ Security
 
 - **RSA-OAEP Encryption**: Sensitive card data is encrypted in the frontend and only decrypted in the backend.
