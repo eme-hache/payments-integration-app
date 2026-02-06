@@ -1,0 +1,2 @@
+export const SHIPPING_FEE = 15000;
+export const PLATFORM_FEE_PERCENTAGE = 0.05;
